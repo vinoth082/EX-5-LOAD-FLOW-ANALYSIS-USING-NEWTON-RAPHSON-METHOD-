@@ -44,6 +44,7 @@ other generator buses and print the results.
 <img width="857" height="461" alt="image" src="https://github.com/user-attachments/assets/d197afe5-598d-4538-9298-4e270cd4f6d6" />
 
 # OUTPUT:
+<img width="649" height="386" alt="image" src="https://github.com/user-attachments/assets/5f09e1cd-4a2a-4b32-9c6a-f1eaacdbe65b" />
 # RESULT:
 Thus,To carry out the load flow analysis for the given network by Newton-Raphson method 
 Is successfully done using an etap software and the ouput is obtained.
